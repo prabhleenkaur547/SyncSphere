@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100;
+  }
+}
+
+/* TipTap Collaborative Editor Styling */
+.tiptap {
+  outline: none !important;
+  min-height: 400px;
+}
+
+.tiptap p.is-editor-empty:first-child::before {
+  color: #94a3b8;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}
+
+/* Remote Collaboration Cursors */
+.collaboration-cursor__caret {
+  position: relative;
+  margin-left: -1px;
+  margin-right: -1px;
+  border-left: 2px solid;
+  border-right: 0;
+  border-color: currentColor;
+  word-break: normal;
+  pointer-events: none;
+}
+
+.collaboration-cursor__label {
+  position: absolute;
+  top: -1.4em;
+  left: -2px;
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  user-select: none;
+  color: white;
+  padding: 1px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+/* Typography styles inside editor */
+.tiptap h1 {
+  @apply text-3xl font-bold text-slate-900 dark:text-white mt-6 mb-3 tracking-tight;
+}
+.tiptap h2 {
+  @apply text-2xl font-bold text-slate-800 dark:text-slate-100 mt-5 mb-2 tracking-tight;
+}
+.tiptap h3 {
+  @apply text-xl font-semibold text-slate-800 dark:text-slate-200 mt-4 mb-2;
+}
+.tiptap p {
+  @apply text-base leading-relaxed text-slate-700 dark:text-slate-300 my-2;
+}
+.tiptap ul {
+  @apply list-disc list-inside space-y-1 my-2 text-slate-700 dark:text-slate-300;
+}
+.tiptap ol {
+  @apply list-decimal list-inside space-y-1 my-2 text-slate-700 dark:text-slate-300;
+}
+.tiptap blockquote {
+  @apply border-l-4 border-brand-500 pl-4 py-1 my-3 italic text-slate-600 dark:text-slate-400 bg-brand-50/50 dark:bg-slate-800/20 rounded-r;
+}
+.tiptap pre {
+  @apply bg-slate-900 text-slate-100 p-4 rounded-xl my-4 font-mono text-sm overflow-x-auto shadow-inner;
+}
+.tiptap code {
+  @apply font-mono text-xs bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-brand-50 px-1.5 py-0.5 rounded border border-slate-200 dark:border-slate-700;
+}
+.tiptap table {
+  @apply border-collapse table-auto w-full my-4 border border-slate-200 dark:border-slate-700;
+}
+.tiptap th {
+  @apply bg-slate-100 dark:bg-slate-800 font-semibold text-left p-2 border border-slate-200 dark:border-slate-700 text-sm;
+}
+.tiptap td {
+  @apply p-2 border border-slate-200 dark:border-slate-700 text-sm;
+}
+.tiptap img {
+  @apply max-w-full rounded-xl shadow-md my-4 border border-slate-200 dark:border-slate-800;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}

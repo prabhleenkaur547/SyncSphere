@@ -1,0 +1,30 @@
+{
+  "name": "realtime-collaborative-workspace-suite",
+  "version": "1.0.0",
+  "description": "Project 19: Real-Time Collaborative Workspace (Docs + Whiteboard) aligned with 5th Sem Web Development Syllabus",
+  "scripts": {
+    "start": "node server/src/server.js",
+    "test": "node server/tests/run-tests.js",
+    "build": "npm run build --prefix client",
+    "lint": "npm run lint --prefix server",
+    "test:models": "npm run test:models --prefix server",
+    "test:client": "npm run test --prefix client",
+    "modules:demo": "npm run modules:demo --prefix server",
+    "repl": "npm run repl --prefix server",
+    "server": "node server/src/server.js",
+    "client": "npm run dev --prefix client"
+  },
+  "keywords": [
+    "crdt",
+    "yjs",
+    "collaboration",
+    "realtime",
+    "whiteboard",
+    "docs",
+    "tiptap",
+    "express",
+    "websockets"
+  ],
+  "author": "Antigravity Engineering",
+  "license": "MIT"
+}

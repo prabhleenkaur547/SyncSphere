@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Local tools
+.tools/
+
+# Dynamic data & uploads
+server/data/
+server/uploads/
+server/logs/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build artifacts
+client/dist/
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
